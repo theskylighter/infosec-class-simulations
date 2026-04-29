@@ -6,6 +6,8 @@ const HashAvalanche = lazy(() => import('./modules/HashAvalanche'))
 const RainbowTable = lazy(() => import('./modules/RainbowTable'))
 const HMAC = lazy(() => import('./modules/HMAC'))
 const DigitalSignatures = lazy(() => import('./modules/DigitalSignatures'))
+const ClassicalCiphers = lazy(() => import('./modules/ClassicalCiphers'))
+const DiffieHellman = lazy(() => import('./modules/DiffieHellman'))
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
             <Route path="/rainbow-tables" element={<RainbowTable />} />
             <Route path="/hmac" element={<HMAC />} />
             <Route path="/digital-signatures" element={<DigitalSignatures />} />
+            <Route path="/classical-ciphers" element={<ClassicalCiphers />} />
+            <Route path="/diffie-hellman" element={<DiffieHellman />} />
           </Routes>
         </Suspense>
       </Layout>

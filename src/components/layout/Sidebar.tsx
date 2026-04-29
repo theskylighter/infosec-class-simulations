@@ -6,6 +6,8 @@ const modules = [
   { path: '/rainbow-tables', name: 'Password Salting & Rainbow Tables' },
   { path: '/hmac', name: 'HMAC Inner/Outer Hash' },
   { path: '/digital-signatures', name: 'Digital Signatures' },
+  { path: '/classical-ciphers', name: 'Classical Ciphers' },
+  { path: '/diffie-hellman', name: 'Diffie-Hellman Exchange' },
 ]
 
 export function Sidebar() {

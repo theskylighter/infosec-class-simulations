@@ -11,8 +11,9 @@
 - [x] **Module 2:** Password Salting & Rainbow Tables (D3.js visualization).
 - [x] **Module 3:** HMAC Inner/Outer Hash (Canvas or diagram flow).
 - [x] **Module 4:** Digital Signatures (Mermaid.js flowchart).
-- [ ] **Module 5:** Classical Ciphers (SVG Caesar cipher wheel).
-- [ ] **Module 6:** Diffie-Hellman Key Exchange (CSS Color Math).
+- [x] **Module 5:** Classical Ciphers (SVG Caesar cipher wheel).
+- [x] **Module 6:** Diffie-Hellman Key Exchange (CSS Color Math).
+- [ ] **Module 7:** DES Key Schedule (SVG permutation table).
 - [ ] **Module 7:** DES Key Schedule (SVG permutation table).
 
 ## Phase 3: Systems Security & Malware
