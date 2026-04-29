@@ -13,7 +13,8 @@
 - [x] **Module 4:** Digital Signatures (Mermaid.js flowchart).
 - [x] **Module 5:** Classical Ciphers (SVG Caesar cipher wheel).
 - [x] **Module 6:** Diffie-Hellman Key Exchange (CSS Color Math).
-- [ ] **Module 7:** DES Key Schedule (SVG permutation table).
+- [x] **Module 7:** DES Key Schedule (SVG permutation table).
+- [ ] **Module 8:** AES SubBytes (S-Box visualization).
 - [ ] **Module 7:** DES Key Schedule (SVG permutation table).
 
 ## Phase 3: Systems Security & Malware
