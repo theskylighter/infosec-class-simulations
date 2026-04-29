@@ -5,6 +5,7 @@ import { Layout } from './components/layout/Layout'
 const HashAvalanche = lazy(() => import('./modules/HashAvalanche'))
 const RainbowTable = lazy(() => import('./modules/RainbowTable'))
 const HMAC = lazy(() => import('./modules/HMAC'))
+const DigitalSignatures = lazy(() => import('./modules/DigitalSignatures'))
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
             <Route path="/hash-avalanche" element={<HashAvalanche />} />
             <Route path="/rainbow-tables" element={<RainbowTable />} />
             <Route path="/hmac" element={<HMAC />} />
+            <Route path="/digital-signatures" element={<DigitalSignatures />} />
           </Routes>
         </Suspense>
       </Layout>
