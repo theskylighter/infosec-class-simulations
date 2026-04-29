@@ -7,7 +7,10 @@ const modules = [
   { path: '/hmac', name: 'HMAC Inner/Outer Hash' },
   { path: '/digital-signatures', name: 'Digital Signatures' },
   { path: '/classical-ciphers', name: 'Classical Ciphers' },
-  { path: '/diffie-hellman', name: 'Diffie-Hellman Exchange' },  { path: '/des-key-schedule', name: 'DES Key Schedule' },]
+  { path: '/diffie-hellman', name: 'Diffie-Hellman Exchange' },
+  { path: '/des-key-schedule', name: 'DES Key Schedule' },
+  { path: '/aes-subbytes', name: 'AES SubBytes (S-Box)' },
+]
 
 export function Sidebar() {
   return (

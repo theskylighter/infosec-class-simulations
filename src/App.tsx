@@ -9,6 +9,7 @@ const DigitalSignatures = lazy(() => import('./modules/DigitalSignatures'))
 const ClassicalCiphers = lazy(() => import('./modules/ClassicalCiphers'))
 const DiffieHellman = lazy(() => import('./modules/DiffieHellman'))
 const DES = lazy(() => import('./modules/DES'))
+const AES_SubBytes = lazy(() => import('./modules/AES_SubBytes'))
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
             <Route path="/classical-ciphers" element={<ClassicalCiphers />} />
             <Route path="/diffie-hellman" element={<DiffieHellman />} />
             <Route path="/des-key-schedule" element={<DES />} />
+            <Route path="/aes-subbytes" element={<AES_SubBytes />} />
           </Routes>
         </Suspense>
       </Layout>
