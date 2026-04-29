@@ -9,7 +9,7 @@
 ## Phase 2: Cryptography & Fundamentals
 - [x] **Module 1:** Hash Avalanche Effect (SubtleCrypto SHA-256 visualization).
 - [x] **Module 2:** Password Salting & Rainbow Tables (D3.js visualization).
-- [ ] **Module 3:** HMAC Inner/Outer Hash (Canvas or diagram flow).
+- [x] **Module 3:** HMAC Inner/Outer Hash (Canvas or diagram flow).
 - [ ] **Module 4:** Digital Signatures (Mermaid.js flowchart).
 - [ ] **Module 5:** Classical Ciphers (SVG Caesar cipher wheel).
 - [ ] **Module 6:** Diffie-Hellman Key Exchange (CSS Color Math).

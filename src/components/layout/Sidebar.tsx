@@ -4,6 +4,7 @@ import { Shield } from 'lucide-react'
 const modules = [
   { path: '/hash-avalanche', name: 'Hash Avalanche Effect' },
   { path: '/rainbow-tables', name: 'Password Salting & Rainbow Tables' },
+  { path: '/hmac', name: 'HMAC Inner/Outer Hash' },
 ]
 
 export function Sidebar() {

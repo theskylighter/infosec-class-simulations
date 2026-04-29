@@ -4,6 +4,7 @@ import { Layout } from './components/layout/Layout'
 
 const HashAvalanche = lazy(() => import('./modules/HashAvalanche'))
 const RainbowTable = lazy(() => import('./modules/RainbowTable'))
+const HMAC = lazy(() => import('./modules/HMAC'))
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
             <Route path="/" element={<Navigate to="/hash-avalanche" replace />} />
             <Route path="/hash-avalanche" element={<HashAvalanche />} />
             <Route path="/rainbow-tables" element={<RainbowTable />} />
+            <Route path="/hmac" element={<HMAC />} />
           </Routes>
         </Suspense>
       </Layout>
