@@ -10,6 +10,7 @@ const modules = [
   { path: '/diffie-hellman', name: 'Diffie-Hellman Exchange' },
   { path: '/des-key-schedule', name: 'DES Key Schedule' },
   { path: '/aes-subbytes', name: 'AES SubBytes (S-Box)' },
+  { path: '/rsa-encryption', name: 'RSA Public Key' },
 ]
 
 export function Sidebar() {

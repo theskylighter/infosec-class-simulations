@@ -15,8 +15,8 @@
 - [x] **Module 6:** Diffie-Hellman Key Exchange (CSS Color Math).
 - [x] **Module 7:** DES Key Schedule (SVG permutation table).
 - [x] **Module 8:** AES SubBytes (S-Box visualization).
-- [ ] **Module 9:** RSA Public Key Encryption (Math demo).
-- [ ] **Module 7:** DES Key Schedule (SVG permutation table).
+- [x] **Module 9:** RSA Public Key Encryption (Math demo).
+- 
 
 ## Phase 3: Systems Security & Malware
 - [ ] **Module 8:** Stack Buffer Overflow (Canvas Memory Layout).
