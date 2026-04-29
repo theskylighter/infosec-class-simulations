@@ -12,6 +12,7 @@ const DES = lazy(() => import('./modules/DES'))
 const AES_SubBytes = lazy(() => import('./modules/AES_SubBytes'))
 const RSA = lazy(() => import('./modules/RSA'))
 const StackBufferOverflow = lazy(() => import('./modules/StackBufferOverflow'))
+const FormatString = lazy(() => import('./modules/FormatString'))
 
 function App() {
   return (
@@ -30,6 +31,7 @@ function App() {
             <Route path="/aes-subbytes" element={<AES_SubBytes />} />
             <Route path="/rsa-encryption" element={<RSA />} />
             <Route path="/stack-buffer-overflow" element={<StackBufferOverflow />} />
+            <Route path="/format-string" element={<FormatString />} />
           </Routes>
         </Suspense>
       </Layout>

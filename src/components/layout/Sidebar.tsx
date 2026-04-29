@@ -12,6 +12,7 @@ const modules = [
   { path: '/aes-subbytes', name: 'AES SubBytes (S-Box)' },
   { path: '/rsa-encryption', name: 'RSA Public Key' },
   { path: '/stack-buffer-overflow', name: 'Stack Buffer Overflow' },
+  { path: '/format-string', name: 'Format-String' },
 ]
 
 export function Sidebar() {

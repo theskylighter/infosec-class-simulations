@@ -20,7 +20,7 @@
 
 ## Phase 3: Systems Security & Malware
 - [x] **Module 10:** Stack Buffer Overflow (Memory Layout Visualization).
-- [ ] **Module 11:** Format-String Vulnerability (Interactive Console Simulation).
+- [x] **Module 11:** Format-String Vulnerability (Interactive Console Simulation).
 - [ ] **Module 12:** Ransomware Attack (Mermaid.js timeline of WannaCry).
 
 ## Phase 4: Web & AI Security
