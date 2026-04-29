@@ -3,6 +3,7 @@ import { Shield } from 'lucide-react'
 
 const modules = [
   { path: '/hash-avalanche', name: 'Hash Avalanche Effect' },
+  { path: '/rainbow-tables', name: 'Password Salting & Rainbow Tables' },
 ]
 
 export function Sidebar() {
