@@ -11,6 +11,7 @@ const DiffieHellman = lazy(() => import('./modules/DiffieHellman'))
 const DES = lazy(() => import('./modules/DES'))
 const AES_SubBytes = lazy(() => import('./modules/AES_SubBytes'))
 const RSA = lazy(() => import('./modules/RSA'))
+const StackBufferOverflow = lazy(() => import('./modules/StackBufferOverflow'))
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
             <Route path="/des-key-schedule" element={<DES />} />
             <Route path="/aes-subbytes" element={<AES_SubBytes />} />
             <Route path="/rsa-encryption" element={<RSA />} />
+            <Route path="/stack-buffer-overflow" element={<StackBufferOverflow />} />
           </Routes>
         </Suspense>
       </Layout>

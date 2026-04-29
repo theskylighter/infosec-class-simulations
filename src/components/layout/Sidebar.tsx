@@ -11,6 +11,7 @@ const modules = [
   { path: '/des-key-schedule', name: 'DES Key Schedule' },
   { path: '/aes-subbytes', name: 'AES SubBytes (S-Box)' },
   { path: '/rsa-encryption', name: 'RSA Public Key' },
+  { path: '/stack-buffer-overflow', name: 'Stack Buffer Overflow' },
 ]
 
 export function Sidebar() {

@@ -19,12 +19,12 @@
 - 
 
 ## Phase 3: Systems Security & Malware
-- [ ] **Module 8:** Stack Buffer Overflow (Canvas Memory Layout).
-- [ ] **Module 9:** Format-String Vulnerability (Interactive Console Simulation).
-- [ ] **Module 10:** Ransomware Attack (Mermaid.js timeline of WannaCry).
+- [x] **Module 10:** Stack Buffer Overflow (Memory Layout Visualization).
+- [ ] **Module 11:** Format-String Vulnerability (Interactive Console Simulation).
+- [ ] **Module 12:** Ransomware Attack (Mermaid.js timeline of WannaCry).
 
 ## Phase 4: Web & AI Security
-- [ ] **Module 11:** SOP & CSRF Simulation.
-- [ ] **Module 12:** XSS & SQLi Sandbox.
-- [ ] **Module 13:** Federated Learning (D3.js).
-- [ ] **Module 14:** Adversarial ML (Canvas model evasion demo).
+- [ ] **Module 13:** SOP & CSRF Simulation.
+- [ ] **Module 14:** XSS & SQLi Sandbox.
+- [ ] **Module 15:** Federated Learning (D3.js).
+- [ ] **Module 16:** Adversarial ML (Canvas model evasion demo).
