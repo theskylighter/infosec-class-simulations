@@ -57,7 +57,7 @@ export default function FederatedLearning() {
 
     // Draw server
     const serverGroup = svg.append('g')
-      .attr('transform', \`translate(\${serverPos.x}, \${serverPos.y})\`)
+      .attr('transform', `translate(${serverPos.x}, ${serverPos.y})`)
 
     serverGroup.append('circle')
       .attr('class', 'server-node')
@@ -89,7 +89,7 @@ export default function FederatedLearning() {
       .enter()
       .append('g')
       .attr('class', 'client')
-      .attr('transform', d => \`translate(\${d.x}, \${d.y})\`)
+      .attr('transform', d => `translate(${d.x}, ${d.y})`)
 
     clientGroups.append('circle')
       .attr('class', 'client-node')
@@ -99,7 +99,7 @@ export default function FederatedLearning() {
       .attr('stroke-width', 2)
 
     clientGroups.append('text')
-      .text(d => \`Client \${d.id}\`)
+      .text(d => `Client ${d.id}`)
       .attr('text-anchor', 'middle')
       .attr('y', 40)
       .attr('fill', '#cbd5e1')
@@ -221,21 +221,21 @@ export default function FederatedLearning() {
         <div className="flex-1 bg-slate-800 border border-slate-700 rounded-lg p-6">
           <h2 className="text-xl font-semibold text-slate-200 mb-4">Training Timeline</h2>
           <ul className="space-y-4">
-            <li className={\`flex items-start gap-3 \${simState === 'broadcasting' ? 'opacity-100' : 'opacity-40'}\`}>
+            <li className={`flex items-start gap-3 ${simState === 'broadcasting' ? 'opacity-100' : 'opacity-40'}`}>
               <div className="mt-1 bg-blue-500 w-3 h-3 rounded-full shrink-0"></div>
               <div>
                 <strong className="text-slate-200 block">1. Broadcast Global Model</strong>
                 <span className="text-sm text-slate-400">The central server sends the current global model weights to a subset of clients.</span>
               </div>
             </li>
-            <li className={\`flex items-start gap-3 \${simState === 'training' ? 'opacity-100' : 'opacity-40'}\`}>
+            <li className={`flex items-start gap-3 ${simState === 'training' ? 'opacity-100' : 'opacity-40'}`}>
               <div className="mt-1 bg-emerald-500 w-3 h-3 rounded-full shrink-0"></div>
               <div>
                 <strong className="text-slate-200 block">2. Local Training</strong>
                 <span className="text-sm text-slate-400">Each client locally computes an update (gradients) by training the model on its private data.</span>
               </div>
             </li>
-            <li className={\`flex items-start gap-3 \${simState === 'aggregating' ? 'opacity-100' : 'opacity-40'}\`}>
+            <li className={`flex items-start gap-3 ${simState === 'aggregating' ? 'opacity-100' : 'opacity-40'}`}>
               <div className="mt-1 bg-purple-500 w-3 h-3 rounded-full shrink-0"></div>
               <div>
                 <strong className="text-slate-200 block">3. Aggregation (FedAvg)</strong>

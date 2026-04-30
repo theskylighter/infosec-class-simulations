@@ -118,15 +118,15 @@ export default function AdversarialML() {
             {predictions.map((pred, i) => (
               <div key={pred.label} className="relative">
                 <div className="flex justify-between items-end mb-1">
-                  <span className={\`font-bold \${i === 0 ? (pred.label === 'Panda' ? 'text-green-400' : 'text-red-400') : 'text-slate-400'}\`}>
+                  <span className={`font-bold ${i === 0 ? (pred.label === 'Panda' ? 'text-green-400' : 'text-red-400') : 'text-slate-400'}`}>
                     {pred.label}
                   </span>
                   <span className="text-slate-300 font-mono">{pred.confidence.toFixed(1)}%</span>
                 </div>
                 <div className="w-full bg-slate-800 rounded-full h-3">
                   <div 
-                    className={\`h-3 rounded-full transition-all duration-300 \${i === 0 ? (pred.label === 'Panda' ? 'bg-green-500' : 'bg-red-500') : 'bg-slate-500'}\`} 
-                    style={{ width: \`\${pred.confidence}%\` }}
+                    className={`h-3 rounded-full transition-all duration-300 ${i === 0 ? (pred.label === 'Panda' ? 'bg-green-500' : 'bg-red-500') : 'bg-slate-500'}`} 
+                    style={{ width: `${pred.confidence}%` }}
                   ></div>
                 </div>
               </div>

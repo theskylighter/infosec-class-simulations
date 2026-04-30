@@ -92,8 +92,8 @@ export default function XssSqliSandbox() {
               <span className="mr-3 text-slate-300 text-sm">Sanitize Output</span>
               <div className="relative">
                 <input type="checkbox" className="sr-only" checked={isXssProtected} onChange={() => setIsXssProtected(!isXssProtected)} />
-                <div className={\`block w-10 h-6 rounded-full \${isXssProtected ? 'bg-green-500' : 'bg-slate-600'}\`}></div>
-                <div className={\`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition \${isXssProtected ? 'transform translate-x-4' : ''}\`}></div>
+                <div className={`block w-10 h-6 rounded-full ${isXssProtected ? 'bg-green-500' : 'bg-slate-600'}`}></div>
+                <div className={`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition ${isXssProtected ? 'transform translate-x-4' : ''}`}></div>
               </div>
             </label>
           </div>
@@ -147,8 +147,8 @@ export default function XssSqliSandbox() {
               <span className="mr-3 text-slate-300 text-sm">Parameterized Query</span>
               <div className="relative">
                 <input type="checkbox" className="sr-only" checked={isSqliProtected} onChange={() => setIsSqliProtected(!isSqliProtected)} />
-                <div className={\`block w-10 h-6 rounded-full \${isSqliProtected ? 'bg-green-500' : 'bg-slate-600'}\`}></div>
-                <div className={\`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition \${isSqliProtected ? 'transform translate-x-4' : ''}\`}></div>
+                <div className={`block w-10 h-6 rounded-full ${isSqliProtected ? 'bg-green-500' : 'bg-slate-600'}`}></div>
+                <div className={`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition ${isSqliProtected ? 'transform translate-x-4' : ''}`}></div>
               </div>
             </label>
           </div>

@@ -63,11 +63,11 @@ export function Sidebar() {
                   key={m.path}
                   to={m.path}
                   className={({ isActive }) =>
-                    \`block px-3 py-2 rounded-md transition-all duration-200 text-sm \${
+                    `block px-3 py-2 rounded-md transition-all duration-200 text-sm ${
                       isActive
                         ? 'bg-blue-600/10 border-l-2 border-blue-500 text-blue-400 font-medium'
                         : 'border-l-2 border-transparent hover:bg-slate-800/50 hover:text-slate-200 text-slate-400'
-                    }\`
+                    }`
                   }
                 >
                   {m.name}

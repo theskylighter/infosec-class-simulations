@@ -28,7 +28,7 @@ export default function CSRFSimulation() {
   const submitLegitimateTransfer = () => {
     const token = csrfProtectionEnabled ? 'VALID_TOKEN_9A8B' : 'none'
     setBalance(prev => Math.max(0, prev - 100))
-    addLog('BankSite', 'POST /api/transfer', 'success', \`Authorized transfer of $100. (Token: \${token})\`)
+    addLog('BankSite', 'POST /api/transfer', 'success', `Authorized transfer of $100. (Token: ${token})`)
   }
 
   const triggerCSRFAttack = () => {
@@ -47,7 +47,7 @@ export default function CSRFSimulation() {
     if (sopEnabled) {
       addLog('AttackerSite', 'fetch("bank.local/api/balance")', 'blocked', 'CORS Error: Blocked by Same-Origin Policy. Cannot read response.')
     } else {
-      addLog('AttackerSite', 'fetch("bank.local/api/balance")', 'success', \`SOP Disabled / CORS misconfigured. Stole data: Balance is $\${balance}.\`)
+      addLog('AttackerSite', 'fetch("bank.local/api/balance")', 'success', `SOP Disabled / CORS misconfigured. Stole data: Balance is $${balance}.`)
     }
   }
 
@@ -66,8 +66,8 @@ export default function CSRFSimulation() {
             <label className="flex items-center cursor-pointer">
               <div className="relative">
                 <input type="checkbox" className="sr-only" checked={sopEnabled} onChange={() => setSopEnabled(!sopEnabled)} />
-                <div className={\`block w-10 h-6 rounded-full \${sopEnabled ? 'bg-green-500' : 'bg-slate-600'}\`}></div>
-                <div className={\`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition \${sopEnabled ? 'transform translate-x-4' : ''}\`}></div>
+                <div className={`block w-10 h-6 rounded-full ${sopEnabled ? 'bg-green-500' : 'bg-slate-600'}`}></div>
+                <div className={`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition ${sopEnabled ? 'transform translate-x-4' : ''}`}></div>
               </div>
               <span className="ml-3 text-slate-300 text-sm">Same-Origin Policy (SOP)</span>
             </label>
@@ -75,8 +75,8 @@ export default function CSRFSimulation() {
             <label className="flex items-center cursor-pointer">
               <div className="relative">
                 <input type="checkbox" className="sr-only" checked={csrfProtectionEnabled} onChange={() => setCsrfProtectionEnabled(!csrfProtectionEnabled)} />
-                <div className={\`block w-10 h-6 rounded-full \${csrfProtectionEnabled ? 'bg-green-500' : 'bg-slate-600'}\`}></div>
-                <div className={\`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition \${csrfProtectionEnabled ? 'transform translate-x-4' : ''}\`}></div>
+                <div className={`block w-10 h-6 rounded-full ${csrfProtectionEnabled ? 'bg-green-500' : 'bg-slate-600'}`}></div>
+                <div className={`dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition ${csrfProtectionEnabled ? 'transform translate-x-4' : ''}`}></div>
               </div>
               <span className="ml-3 text-slate-300 text-sm">Anti-CSRF Tokens</span>
             </label>
@@ -98,8 +98,8 @@ export default function CSRFSimulation() {
             <h2 className="text-2xl font-bold text-slate-100 mb-4">Secure Bank</h2>
             <div className="mb-6 p-4 bg-slate-800 rounded-lg text-center">
               <div className="text-slate-400 text-sm uppercase tracking-wider mb-1">Current Balance</div>
-              <div className={\`text-4xl font-mono \${balance > 0 ? 'text-green-400' : 'text-red-400'}\`}>
-                \${balance}.00
+              <div className={`text-4xl font-mono ${balance > 0 ? 'text-green-400' : 'text-red-400'}`}>
+                ${balance}.00
               </div>
             </div>
             
@@ -170,11 +170,11 @@ export default function CSRFSimulation() {
             logs.map(log => (
               <div key={log.id} className="flex flex-col border-b border-slate-800 pb-2">
                 <div className="flex items-center gap-2 mb-1">
-                  <span className={\`px-2 py-0.5 rounded text-xs \${log.source === 'BankSite' ? 'bg-blue-900 text-blue-300' : 'bg-red-900 text-red-300'}\`}>
+                  <span className={`px-2 py-0.5 rounded text-xs ${log.source === 'BankSite' ? 'bg-blue-900 text-blue-300' : 'bg-red-900 text-red-300'}`}>
                     {log.source}
                   </span>
                   <span className="text-slate-300">{log.action}</span>
-                  <span className={\`ml-auto px-2 py-0.5 rounded text-xs uppercase \${log.status === 'success' ? 'bg-green-900 text-green-400' : 'bg-orange-900 text-orange-400'}\`}>
+                  <span className={`ml-auto px-2 py-0.5 rounded text-xs uppercase ${log.status === 'success' ? 'bg-green-900 text-green-400' : 'bg-orange-900 text-orange-400'}`}>
                     {log.status}
                   </span>
                 </div>
