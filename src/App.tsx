@@ -13,6 +13,11 @@ const AES_SubBytes = lazy(() => import('./modules/AES_SubBytes'))
 const RSA = lazy(() => import('./modules/RSA'))
 const StackBufferOverflow = lazy(() => import('./modules/StackBufferOverflow'))
 const FormatString = lazy(() => import('./modules/FormatString'))
+const RansomwareAttack = lazy(() => import('./modules/RansomwareAttack'))
+const CSRFSimulation = lazy(() => import('./modules/CSRFSimulation'))
+const XssSqliSandbox = lazy(() => import('./modules/XssSqliSandbox'))
+const FederatedLearning = lazy(() => import('./modules/FederatedLearning'))
+const AdversarialML = lazy(() => import('./modules/AdversarialML'))
 
 function App() {
   return (
@@ -32,6 +37,11 @@ function App() {
             <Route path="/rsa-encryption" element={<RSA />} />
             <Route path="/stack-buffer-overflow" element={<StackBufferOverflow />} />
             <Route path="/format-string" element={<FormatString />} />
+            <Route path="/ransomware-attack" element={<RansomwareAttack />} />
+            <Route path="/csrf-simulation" element={<CSRFSimulation />} />
+            <Route path="/xss-sqli-sandbox" element={<XssSqliSandbox />} />
+            <Route path="/federated-learning" element={<FederatedLearning />} />
+            <Route path="/adversarial-ml" element={<AdversarialML />} />
           </Routes>
         </Suspense>
       </Layout>
