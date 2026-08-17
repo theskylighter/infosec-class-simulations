@@ -1,8 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 
 export default function HMAC() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
-  const [step, setStep] = useState(0)
 
   // Canvas animation for data flow
   useEffect(() => {
@@ -12,7 +11,7 @@ export default function HMAC() {
     if (!ctx) return
 
     let animationFrameId: number
-    let particles: {x: number, y: number, speed: number, size: number}[] = []
+    const particles: {x: number, y: number, speed: number, size: number}[] = []
 
     const resize = () => {
       canvas.width = canvas.offsetWidth

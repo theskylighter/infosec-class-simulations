@@ -9,6 +9,13 @@ const INITIAL_STACK = [
   { addr: '0x7fffffffdfd4', val: 0x080484e5, desc: 'Return Addr', hex: '0x080484e5' },
 ]
 
+interface StackItem {
+  addr: string
+  val: number
+  desc: string
+  hex: string
+}
+
 export default function FormatString() {
   const [inputStr, setInputStr] = useState('Hello %p %p %x')
   
@@ -41,8 +48,6 @@ export default function FormatString() {
         if (stackPointer < stack.length) {
           accessed.add(stackPointer)
           out += 'SEGFAULT'
-          chars += 8
-          stackPointer++
           break // program crashes
         }
       } else if (part === '%n') {
@@ -130,7 +135,7 @@ export default function FormatString() {
                <div className="col-span-3 text-right">Data</div>
              </div>
              
-             {modifiedStack.map((cell: any, idx: number) => {
+             {modifiedStack.map((cell: StackItem, idx: number) => {
                const isAccessed = accessedIndices.has(idx);
                const isModified = cell.val !== INITIAL_STACK[idx].val;
 

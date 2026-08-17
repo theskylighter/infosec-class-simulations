@@ -137,7 +137,7 @@ export default function FederatedLearning() {
         .attr('cx', d => d.x)
         .attr('cy', d => d.y)
         .remove()
-        .on('end', (d, i) => {
+        .on('end', (_, i) => {
           if (i === clients.length - 1) setTimeout(() => setSimState('training'), 200)
         })
     } else if (simState === 'training') {
@@ -151,7 +151,7 @@ export default function FederatedLearning() {
         .duration(500)
         .attr('fill', '#64748b')
         .attr('stroke', '#94a3b8')
-        .on('end', (d, i) => {
+        .on('end', (_, i) => {
           if (i === clients.length - 1) setTimeout(() => setSimState('aggregating'), 200)
         })
     } else if (simState === 'aggregating') {
@@ -170,7 +170,7 @@ export default function FederatedLearning() {
         .attr('cx', serverPos.x)
         .attr('cy', serverPos.y)
         .remove()
-        .on('end', (d, i) => {
+        .on('end', (_, i) => {
           if (i === clients.length - 1) {
             serverGroup.select('.server-node')
               .transition().duration(500)

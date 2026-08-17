@@ -36,7 +36,7 @@ export default function XssSqliSandbox() {
   const handleSqliSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     
-    let results: typeof MOCK_DB = []
+    let results: typeof MOCK_DB
     if (isSqliProtected) {
       // Parameterized query simulation: strict exact match mapping to exactly one parameter
       results = MOCK_DB.filter(u => u.username === sqliInput)

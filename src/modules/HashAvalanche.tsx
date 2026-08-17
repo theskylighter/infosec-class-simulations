@@ -1,26 +1,31 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect } from 'react'
 
 export default function HashAvalanche() {
   const [input, setInput] = useState('Hello World')
   const [hashBits, setHashBits] = useState<number[]>([])
 
-  const computeHashBits = async (text: string) => {
-    const encoder = new TextEncoder()
-    const data = encoder.encode(text)
-    const hashBuffer = await crypto.subtle.digest('SHA-256', data)
-    const hashArray = Array.from(new Uint8Array(hashBuffer))
-    const bits: number[] = []
-    
-    hashArray.forEach(byte => {
-      for (let i = 7; i >= 0; i--) {
-        bits.push((byte >> i) & 1)
-      }
-    })
-    setHashBits(bits)
-  }
-
   useEffect(() => {
-    computeHashBits(input)
+    let active = true
+    async function compute() {
+      const encoder = new TextEncoder()
+      const data = encoder.encode(input)
+      const hashBuffer = await crypto.subtle.digest('SHA-256', data)
+      const hashArray = Array.from(new Uint8Array(hashBuffer))
+      const bits: number[] = []
+      
+      hashArray.forEach(byte => {
+        for (let i = 7; i >= 0; i--) {
+          bits.push((byte >> i) & 1)
+        }
+      })
+      if (active) {
+        setHashBits(bits)
+      }
+    }
+    compute()
+    return () => {
+      active = false
+    }
   }, [input])
 
   return (

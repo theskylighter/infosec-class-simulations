@@ -23,16 +23,6 @@ export default function AdversarialML() {
     // Draw "base image" (a simple abstract pattern to represent a Panda)
     ctx.clearRect(0, 0, width, height)
     
-    // Base colors roughly resembling a panda
-    const baseColors = ['#ffffff', '#000000', '#f3f4f6', '#334155']
-    
-    // Generate a standard pseudo-random image using a consistent seed so it doesn't flicker
-    let seed = 12345
-    const random = () => {
-      seed = (seed * 9301 + 49297) % 233280
-      return seed / 233280
-    }
-
     const imgData = ctx.createImageData(width, height)
     
     // Fill background abstractly

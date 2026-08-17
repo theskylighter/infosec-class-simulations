@@ -36,7 +36,7 @@ export default function StackBufferOverflow() {
   }
 
   // Return Address
-  let retAddr = ['00', '40', '00', '00'] // Default safe return address (hex-ish representation)
+  const retAddr = ['00', '40', '00', '00'] // Default safe return address (hex-ish representation)
   let isRetAddrCorrupted = false
 
   for (let i = 0; i < 4; i++) {

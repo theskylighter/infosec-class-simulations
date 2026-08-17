@@ -14,7 +14,7 @@ const PC1_TABLE = [
 
 export default function DES() {
   // Initialize with a random 64-bit key
-  const [key, setKey] = useState<number[]>(
+  const [key, setKey] = useState<number[]>(() =>
     Array.from({ length: 64 }, () => Math.random() > 0.5 ? 1 : 0)
   )
 

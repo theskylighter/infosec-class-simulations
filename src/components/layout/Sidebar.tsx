@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { Shield, Fingerprint, HardDrive, Globe, Network, Terminal } from 'lucide-react'
+import { Shield, Fingerprint, Globe, Terminal } from 'lucide-react'
 
 const groups = [
   {
